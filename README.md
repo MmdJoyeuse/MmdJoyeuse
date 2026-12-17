@@ -14,4 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-An absolute beginner, Learning python for now, Trying to find out what the hell I want to do.
+## Hi, I'm Mohammad.
+An absolute beginner, Trying to find out what the hell I want to do.
+
+- Currently working on [Gerdamooz](gerdamooz.ir)
+- Learning Python
